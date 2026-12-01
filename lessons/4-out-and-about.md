@@ -25,16 +25,22 @@ source: AllSet: Using the verb "qu" | https://resources.allsetlearning.com/chine
 Say where something is with: thing + 在 + place + direction word.
 ### Left, right, front, back
 The 边 and 面 versions mean the same: 前边 = 前面.
+visual: facing
 words: 左边, 右边, 前面, 后面, 前边, 后边
 - 厕所在左边。 | cèsuǒ zài zuǒbiān. | The restroom is on the left.
 - 学校在医院后面。 | xuéxiào zài yīyuàn hòumiàn. | The school is behind the hospital.
 ### In, out, on, under
 Short 上 and 里 attach straight to a noun: 桌子上 (on the table), 家里 (at home).
+visual: box-positions
 words: 上, 下, 上面, 下面, 里, 里面, 外面, 向上, 向下
 - 书在桌子上。 | shū zài zhuōzi shàng. | The book is on the table.
 ### Next to, across, between
+A 和 B 中间 means "between A and B."
+visual: street
 words: 旁边, 对面, 中间, 周围, 角落, 尽头, 对角线
-- 银行在超市对面。 | yínháng zài chāoshì duìmiàn. | The bank is across from the supermarket.
+- 银行在商店旁边。 | yínháng zài shāngdiàn pángbiān. | The bank is next to the shop.
+- 商店在银行和医院中间。 | shāngdiàn zài yínháng hé yīyuàn zhōngjiān. | The shop is between the bank and the hospital.
+- 超市在商店对面。 | chāoshì zài shāngdiàn duìmiàn. | The supermarket is across from the shop.
 ### Near and far
 离 + place + 远 / 近: 离这里很近 (it's close to here).
 words: 附近, 远, 近
@@ -42,6 +48,7 @@ words: 附近, 远, 近
 - 很近！ | hěn jìn! | It's close!
 ### Compass points
 东西 (“east-west”) also means “things.”
+visual: compass
 words: 北, 南, 东, 西
 ### Finding things
 words: 找, 找到, 找不到

@@ -25,6 +25,7 @@ Lesson format (lessons/ and grammar/ use the same one). Keep it short: no long p
                                     (for a word listed twice, add its type: 听 [measure word])
   - A short tip                     the first tip is the section's intro; the rest are notes.
                                     Tips containing ❌ go under "Watch out". (**bold**, `code` work)
+  visual: compass                   a diagram from tools/visuals.py, drawn after the explanation
   ### Sub-section title            a sub-section with its own explanation, words, tips and examples
   A line of plain text              explanation (one or two sentences)
   ### Examples
@@ -45,6 +46,7 @@ import re
 import unicodedata
 
 import build_notes as bn
+import visuals
 
 ROOT = bn.ROOT
 OUT = ROOT / "topics"
@@ -128,7 +130,7 @@ def parse_lesson(path, prefix):
                     L["see"].append((label.strip(), url.strip()))
         elif st.startswith("## "):
             sec = cur = {"title": st[3:].strip(), "tag": "", "pattern": "", "intro": [], "words": [], "tips": [],
-                         "examples": [], "try": [], "sources": [], "subs": []}
+                         "examples": [], "try": [], "sources": [], "subs": [], "visuals": []}
             L["sections"].append(sec)
         elif sec is None:
             continue
@@ -137,7 +139,7 @@ def parse_lesson(path, prefix):
             if name.lower() in ("examples", "try it", "practice"):
                 cur = sec
             else:
-                cur = {"title": name, "intro": [], "words": [], "tips": [], "examples": []}
+                cur = {"title": name, "intro": [], "words": [], "tips": [], "examples": [], "visuals": []}
                 sec["subs"].append(cur)
         elif st.startswith("tag:"):
             sec["tag"] = st[4:].strip()
@@ -146,6 +148,8 @@ def parse_lesson(path, prefix):
         elif st.startswith("source:"):
             label, _, url = st[7:].partition("|")
             sec["sources"].append((label.strip(), url.strip()))
+        elif st.startswith("visual:"):
+            cur["visuals"].append(st[7:].strip())
         elif st.startswith("words:"):
             cur["words"] += [w.strip() for w in st[6:].split(",") if w.strip()]
         elif st.startswith("- try:"):
@@ -379,7 +383,7 @@ def page(title, crumbs, body, toggles=True, skip="", script="", search=True):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&family=Noto+Serif+TC:wght@500;700&display=swap" rel="stylesheet">
-<style>{CSS}</style>
+<style>{CSS}{visuals.CSS}</style>
 </head>
 <body>
 <main>
@@ -638,6 +642,7 @@ def render_sub(sub, anchor, keys):
     """A sub-section: a short explanation, then its words, notes and examples."""
     out = [f'<div class="subsec"><h3 class="subh" id="{anchor}">{esc(sub["title"])}</h3>']
     out += [f'<p class="explain">{inline(p)}</p>' for p in sub["intro"]]
+    out += [visuals.render(v) for v in sub["visuals"]]
     if sub["words"]:
         out.append('<div class="words">' + "".join(word_row(WORDS[w]) for w in sub["words"]) + "</div>")
     if sub["tips"]:
@@ -664,6 +669,7 @@ def render_section(a):
         out.append('<dl class="facts">' + "".join(facts) + "</dl>")
     if a["intro"]:
         out.append(f'<p class="intro">{inline(a["intro"])}</p>')
+    out += [visuals.render(v) for v in s["visuals"]]
     parts = []
     if s["pattern"]:
         parts.append(("structure", "Structure"))
