@@ -7,10 +7,12 @@ related: Jobs & free time; Grammar: Numbers, measure words, dates and time; Gram
 Time words go before the verb: 我明天去 (I'm going tomorrow).
 ### Today, tomorrow, yesterday
 天 means “day.”
-words: 今天, 明天, 昨天, 现在
+visual: days
+words: 今天, 明天, 昨天, 前天, 后天, 现在
 - 我今天很忙。 | wǒ jīntiān hěn máng. | I'm busy today.
 ### Days of the week
 星期 + a number: 星期一 is Monday. Sunday is 星期天. Taiwan says xīngqí.
+visual: week
 words: 星期, 星期天, 周末
 - 今天星期几？ 今天星期五。 | jīntiān xīngqī jǐ? jīntiān xīngqīwǔ. | What day is it? It's Friday.
 - 周末你做什么？ | zhōumò nǐ zuò shénme? | What are you doing this weekend?
@@ -27,10 +29,12 @@ source: AllSet: Structure of days of the week | https://resources.allsetlearning
 
 ## Clock time
 ### Telling the time
-2 o'clock is 两点, not 二点.
-words: 点, 分, 时, 秒
+2 o'clock is 两点, not 二点. Half past is 半: 三点半.
+visual: clock
+words: 点, 分, 半, 时, 秒
 - 现在几点？ | xiànzài jǐ diǎn? | What time is it?
 - 现在三点二十分。 | xiànzài sān diǎn èrshí fēn. | It's 3:20.
+- 我们三点半见。 | wǒmen sān diǎn bàn jiàn. | See you at 3:30.
 ### How long
 An hour of time is 小时 (xiǎoshí); 时 alone is formal.
 words: 分钟, 时候
@@ -43,6 +47,7 @@ source: AllSet: Comparing "er" and "liang" | https://resources.allsetlearning.co
 ## Parts of the day
 Add these before a clock time to be exact: 下午三点 (3 p.m.).
 ### Morning to night
+visual: day-parts
 words: 早上, 上午, 中午, 下午, 晚上
 - 我早上七点起床。 | wǒ zǎoshang qī diǎn qǐchuáng. | I get up at 7 in the morning.
 - 我们下午见。 | wǒmen xiàwǔ jiàn. | See you this afternoon.
@@ -54,6 +59,7 @@ source: AllSet: Time words and word order | https://resources.allsetlearning.com
 天气怎么样？ asks about the weather. Weather words work like adjectives (很热) or verbs (下雨).
 ### The four seasons
 Each season ends in 天.
+visual: seasons
 words: 春天, 夏天, 秋天, 冬天
 - 台湾的夏天很热。 | Táiwān de xiàtiān hěn rè. | Taiwan's summers are hot.
 ### Hot and cold
