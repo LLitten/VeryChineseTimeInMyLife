@@ -27,7 +27,7 @@ Hold real conversations in Mandarin with friends, several of them from Taiwan. S
 ## Files
 | File | What it holds |
 |---|---|
-| `vocab.csv` | Every word and phrase (612 rows, including the zhuyin chart), grouped by the learner's notebook topics in notebook order. Columns are described below. |
+| `vocab.csv` | Every word and phrase (628 rows, including the zhuyin chart), grouped by the learner's notebook topics in notebook order. Columns are described below. |
 | `grammar/` | Grammar lessons, one per notebook section, plus practice sentences from the notes. Same format as `lessons/`, with a level tag, a pattern box and `source:` lines per section. Checked against the AllSet Chinese Grammar Wiki, the learner's main reference. |
 | `progress.md` | Everything personal: session log, exam results, mistakes to watch, the A1 grammar checklist with what's learned, corrections to the handwritten notes, and open questions. |
 | `study-plan.md` | Daily routine, weekly rhythm, four-week roadmap and checkpoints. |

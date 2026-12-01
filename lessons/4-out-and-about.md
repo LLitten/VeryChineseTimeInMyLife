@@ -60,10 +60,18 @@ source: AllSet: Expressing existence with "you" | https://resources.allsetlearni
 
 ## Getting around
 ### Coming and going
-来 is toward the speaker, 去 away from them.
-words: 来, 去, 走, 回, 到
+来 is toward the speaker, 去 away from them. Where the speaker is decides which one.
+visual: come-go
+words: 来, 去, 这里, 那里, 走
+- 你来我家吧！ | nǐ lái wǒ jiā ba! | Come over to my place!
+- 我明天去学校。 | wǒ míngtiān qù xuéxiào. | I'm going to school tomorrow.
+### Arriving and going back
+到 is arriving; 回 is going back where you came from, usually home.
+visual: trip
+words: 到, 回, 回来, 回去
 - 你什么时候回家？ | nǐ shénme shíhou huí jiā? | When are you going home?
 - 我到了！ | wǒ dào le! | I'm here!
+- 我回来了！ | wǒ huílái le! | I'm back!
 ### Taking transport
 坐 + vehicle = take it: 坐飞机. Scooters and bikes use 骑 (qí, ride).
 words: 坐, 开, 飞机, 出租车, 司机

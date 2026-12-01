@@ -24,6 +24,18 @@ pattern: Verb + 来 (toward you) / 去 (away from you)
 - 来 = toward the speaker. 去 = away from the speaker.
 - 上来 come up · 上去 go up · 下来 come down · 下去 go down.
 - A place goes before 来 / 去: 回中国来, not ❌ 回来中国.
+- After a verb, 来 and 去 are often said lightly, without their tone: 上来 shànglai.
+words: 进, 出, 楼上, 楼下
+### Up and down
+Pick 来 or 去 by where the speaker is, not by where the mover is.
+visual: up-down
+words: 上来, 上去, 下来, 下去
+- 我在楼下，你下来吧。 | wǒ zài lóuxià, nǐ xiàlái ba. | I'm downstairs. Come down.
+### In and out
+visual: in-out
+words: 进来, 进去, 出来, 出去
+- 请进来！ | qǐng jìnlái! | Please come in!
+- 我们出去吃饭吧。 | wǒmen chūqù chīfàn ba. | Let's go out to eat.
 ### Examples
 - 你下来吧！ | nǐ xiàlái ba! | Come down!
 - 我在楼上，你上来。 | wǒ zài lóushàng, nǐ shànglái. | I'm upstairs. Come up. | AllSet
